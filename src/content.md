@@ -5,10 +5,13 @@
 ISS研究会では1993年より毎年冬にワークショップ（WISS）を開催しています．
 
 #### News
-- WISS 2026は2026年12月9日（水）-12月11日（金）に苗場（新潟県）で開催されます。
-  - [WISS 2026](https://www.wiss.org/WISS2026/)
+- WISS 2027は2027年12月8日（水）-12月10日（金）にメルキュール福岡宗像リゾート＆スパ（福岡県）で開催予定です。
 
 #### Archives
+- WISS 2026は2026年12月9日（水）-12月11日（金）に苗場プリンスホテル（新潟県）で開催されました。
+  - [WISS 2026](https://www.wiss.org/WISS2026/)
+  - [WISS 2026 ウェブ予稿集](https://www.wiss.org/WISS2026Proceedings/)
+  - [WISS 2026 電子予稿集（PDF）](https://www.wiss.org/WISS2026/downloads/proceedings.pdf)
 - WISS 2025は2025年12月3日（水）-12月5日（金）に定山渓（北海道）で開催されました。
   - [WISS 2025](https://www.wiss.org/WISS2025/)
   - [WISS 2025 ウェブ予稿集](https://www.wiss.org/WISS2025Proceedings/)
